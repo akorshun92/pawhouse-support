@@ -1,0 +1,12 @@
+body { margin: 0; background: #fff8e8; color: #5c3826; font: 17px/1.6 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+header img { width: 72px; height: 72px; border-radius: 17px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0; }
+header p { margin: 4px 0 0; color: #7a5c49; }
+h2 { font-size: 20px; line-height: 1.3; margin: 36px 0 8px; }
+a { color: #a0431f; overflow-wrap: anywhere; }
+details { background: #fffdf6; border: 1px solid #e6d5bf; border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 8px 0 4px; }
+footer { margin-top: 48px; font-size: 14px; color: #7a5c49; }
